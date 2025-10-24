@@ -1,0 +1,3 @@
+C:\Users\kevin\source\repos\AnimacionesFigura\Animacio.21FBD66C\x64\Debug\AnimacionesFigura.vcxproj.AssemblyReference.cache
+C:\Users\kevin\source\repos\AnimacionesFigura\Animacio.21FBD66C\x64\Debug\AnimacionesFigura.FrmFiguras.resources
+C:\Users\kevin\source\repos\AnimacionesFigura\Animacio.21FBD66C\x64\Debug\AnimacionesFigura.vcxproj.GenerateResource.cache
