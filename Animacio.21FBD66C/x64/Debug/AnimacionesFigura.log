@@ -1,4 +1,9 @@
 ﻿  FrmFiguras.cpp
+  GestorFiguras.cpp
+C:\Users\kevin\source\repos\AnimacionesFigura\GestorFiguras.cpp(37,105): warning C4244: 'argumento': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\kevin\source\repos\AnimacionesFigura\GestorFiguras.cpp(37,80): warning C4244: 'argumento': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\kevin\source\repos\AnimacionesFigura\GestorFiguras.cpp(42,111): warning C4244: 'argumento': conversión de 'double' a 'int'; posible pérdida de datos
+C:\Users\kevin\source\repos\AnimacionesFigura\GestorFiguras.cpp(42,88): warning C4244: 'argumento': conversión de 'double' a 'int'; posible pérdida de datos
   Principal.cpp
   Generando código...
   Circulo.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
